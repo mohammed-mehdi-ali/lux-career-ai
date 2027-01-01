@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Luxembourg Career Intelligence</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<aside id="sidebar">
+  <div class="brand"><a class="mark" href="#dashboard" aria-label="Dashboard">LC</a>
+    <div>Lux Career AI<small>Career dashboard</small></div>
+    <button class="icon" id="close" aria-label="Close menu"></button>
+  </div>
+  <nav aria-label="Career dashboard"></nav>
+  <footer><a class="flex" href="#settings" id="storage"></a></footer>
+</aside>
+<div id="scrim"></div>
+<main>
+  <header>
+    <div class="bar flex">
+      <button id="menu" class="icon" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false"></button>
+      <div class="search">
+        <input id="search" type="search" aria-label="Search jobs, companies, skills and documents" placeholder="Search" autocomplete="off" aria-controls="suggestions">
+        <div id="suggestions" hidden></div>
+      </div>
+      <a class="who" href="#profileDetails" title="Master Resume"></a>
+    </div>
+  </header>
+  <div id="notice" role="alert"></div>
+  <div id="view" tabindex="-1"></div>
+</main>
+<div id="toast" role="status"></div>
+<pre id="paper"></pre>
+<dialog id="dialog" aria-label="Career tools"></dialog>
+<script src="./app.js"></script>
+</body>
+</html>
